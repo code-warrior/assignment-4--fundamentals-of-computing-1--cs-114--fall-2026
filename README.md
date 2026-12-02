@@ -1,4 +1,4 @@
-# Spring 2025 Fundamentals of Computing I — Assignment 4
+# Fall 2026 Fundamentals of Computing I — Assignment 4
 
 * **Read these instructions repeatedly until you understand, then begin your project. If something is not clear, ask.**
 
